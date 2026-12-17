@@ -1,0 +1,543 @@
+{
+  "location": {
+    "station": "KCLT",
+    "name": "Charlotte Douglas International Airport",
+    "short": "Charlotte",
+    "lat": 35.2271,
+    "lon": -80.8431,
+    "fips": "37119",
+    "area": "Charlotte Metro"
+  },
+  "timezone": "America/New_York",
+  "user_agent": "(Carolina Weather Group graphics, rickymatthewswx@gmail.com)",
+  "logo_path": "cwg_logo.png",
+  "brand_name": "Carolina Weather Group",
+  "evening_switch_hour": 15,
+  "heat_index_min": 90,
+  "graphics": [
+    "daily",
+    "what_to_know",
+    "7day",
+    "hourly",
+    "feels_like",
+    "wind_chill",
+    "dewpoints",
+    "rain_totals",
+    "wind",
+    "gust_bars_48",
+    "gust_bars_48_dir",
+    "spc_hazards",
+    "spc_3panel",
+    "model_maps",
+    "rrfs_maps",
+    "precip_timeline",
+    "today_vs_tomorrow",
+    "week_extremes",
+    "what_to_expect",
+    "safety_graphics",
+    "gust_table_48",
+    "gust_peaks",
+    "current",
+    "alerts",
+    "alert_maps",
+    "outlooks",
+    "ffg",
+    "ndfd_maps",
+    "winter_maps",
+    "tides",
+    "high_tides",
+    "beach",
+    "rip_current_risk",
+    "yesterday",
+    "month_rain",
+    "reports",
+    "drought",
+    "record_watch",
+    "above_average",
+    "below_average",
+    "first_freeze",
+    "frost_risk",
+    "temp_drop",
+    "temp_drop_highs",
+    "state_outlooks",
+    "state_temps",
+    "state_windchill",
+    "asos_temps",
+    "obs_rain",
+    "city_table",
+    "rain_timing",
+    "state_fields",
+    "hr_temps",
+    "aurora",
+    "outage_risk",
+    "temp_vs_normal",
+    "holiday_forecast",
+    "snow_probability",
+    "sunset_quality",
+    "degree_days",
+    "frost_region",
+    "freeze_potential",
+    "commute",
+    "weekend",
+    "sun_uv",
+    "air_quality",
+    "tropics",
+    "warning_count",
+    "aviation",
+    "aviation_raleigh",
+    "aviation_charleston",
+    "holiday_countdown",
+    "tropical_pack",
+    "zooms",
+    "regional_7day"
+  ],
+  "_ndfd_maps": "Snowfall (next snow_hours) and 24-h max wind / gust maps from NDFD GRIB2. Needs: pip install eccodes numpy. Snow map is skipped when no snow is forecast.",
+  "snow_hours": 72,
+  "wind_maps": [
+    "wind",
+    "gust"
+  ],
+  "ndfd_sectors": [
+    "seast",
+    "conus"
+  ],
+  "colors": {},
+  "alert_states": [
+    "NC",
+    "SC"
+  ],
+  "_alert_counties": "FIPS of the Charlotte Metro counties: alerts touching none of these are ignored for the home alert graphics. Empty list = every alert in alert_states.",
+  "alert_counties": [
+    "37119",
+    "37025",
+    "37071",
+    "37179",
+    "37097",
+    "37109",
+    "37159",
+    "37167",
+    "37045",
+    "37035",
+    "45091",
+    "45057",
+    "45023"
+  ],
+  "alert_graphics_max": 6,
+  "abbreviations": {
+    "Elizabeth City": "Eliz. City",
+    "Wrightsville Beach": "Wrightsville Bch",
+    "North Myrtle Beach": "N. Myrtle Beach"
+  },
+  "extended_rainfall": true,
+  "_extended_rainfall": "NDFD rainfall amounts stop ~72 h out. true = fill later days with NBM guidance (Open-Meteo, no key); those bars are marked as model guidance.",
+  "wind_chill_start": 30,
+  "spc_days": [
+    1,
+    2,
+    3
+  ],
+  "ero_days": [
+    1,
+    2,
+    3
+  ],
+  "wpc_qpf": true,
+  "_outlooks": "SPC Day 1 is always drawn; other days are skipped when there's no risk area on the map.",
+  "formats": [
+    "wide"
+  ],
+  "_formats": "Wide and square are on by default; add \"vertical\" and/or \"post\" here (or tick them in the editor) to render those sizes. wide = 1920x1080 (TV/OBS/YouTube, top of output folder); vertical = 1080x1920 (Stories/Reels/TikTok) in output/.../vertical; post = 1080x1350 (Facebook/Instagram feed, 4:5) in output/.../post; square = 1080x1080 (1:1, Facebook/Instagram square) in output/.../square",
+  "tide_station": "8658120",
+  "tide_station_name": "Wilmington (Cape Fear River)",
+  "_tide_flood_stages": "Used only if the NWS gauge's official stages can't be fetched (ft MLLW).",
+  "srf_office": "ILM",
+  "cwf_office": "ILM",
+  "marine_zones": {
+    "AMZ250": "Surf City to Cape Fear",
+    "AMZ252": "Cape Fear to Little River",
+    "AMZ254": "Little River to Murrells Inlet"
+  },
+  "cli_location": "CLT",
+  "acis_station": "CLTthr",
+  "uv_zip": "28202",
+  "airport": "KCLT",
+  "warning_count_states": [
+    "NC",
+    "SC"
+  ],
+  "first_freeze_always": false,
+  "tropics_always": false,
+  "warning_count_always": false,
+  "_tide_sites": "High tide graphic sites. 'nwps' = NWS gauge ID (official forecast + flood stages); 'search' finds the gauge ID by name automatically (run --outlook-debug to see what it found, then pin it as nwps); 'coops' = NOAA tide station used as a backup (astronomical tide).",
+  "tide_sites": [
+    {
+      "name": "Wilmington",
+      "coops": "8658120",
+      "search": "Wilmington"
+    },
+    {
+      "name": "Wrightsville Beach",
+      "coops": "8658163",
+      "search": "Wrightsville Beach"
+    },
+    {
+      "name": "Beaufort NC",
+      "coops": "8656483",
+      "search": "Beaufort"
+    },
+    {
+      "name": "Oregon Inlet Marina",
+      "coops": "8652587",
+      "search": "Oregon Inlet"
+    },
+    {
+      "name": "Myrtle Beach",
+      "coops": "8661070",
+      "search": "Springmaid Pier"
+    },
+    {
+      "name": "Charleston",
+      "coops": "8665530",
+      "search": "Charleston"
+    }
+  ],
+  "qpf_state_map": true,
+  "_dma_counties": "Charlotte Metro DMA counties (FIPS), outlined on the statewide rainfall map.",
+  "dma_counties": [
+    "37119",
+    "37025",
+    "37071",
+    "37179",
+    "37097",
+    "37109",
+    "37159",
+    "37167",
+    "37045",
+    "37035",
+    "45091",
+    "45057",
+    "45023"
+  ],
+  "qpf_maps": [
+    "1-2",
+    "1-3",
+    "1-5",
+    "1-7"
+  ],
+  "_qpf_maps": "WPC rainfall maps to make (days). Each gets a Charlotte Metro map and, with qpf_state_map, a North & South Carolina map.",
+  "_winter_maps": "WPC snow/ice probability maps (chance of 4\", 8\", 12\" snow and 0.25\" ice, Days 1-3) and Winter Storm Severity Index maps. Maps with nothing in the area are skipped (winter_always: true makes them anyway). winter_state_map adds a Virginia & North Carolina version of each.",
+  "winter_days": [
+    1,
+    2,
+    3
+  ],
+  "snow_prob_thresholds": [
+    4,
+    8,
+    12
+  ],
+  "ice_prob": true,
+  "wssi_periods": [
+    "1",
+    "2",
+    "3",
+    "1-3"
+  ],
+  "winter_state_map": true,
+  "winter_always": false,
+  "cli_today_after_hour": 17,
+  "_cli_today_after_hour": "From this hour on (local), the climate graphics use today's afternoon NWS climate report so they include today. Before then (or until that report is out) they use yesterday's complete report.",
+  "_cpc_hazards": "CPC U.S. Hazards Outlook on an eastern U.S. map (Great Lakes to the Gulf): one graphic for all hazards and a separate heavy rain / flooding graphic. cpc_periods: '8-14' (and '3-7' when CPC's map service has it). The Days 8-14 hazards map is always made (cpc_show_empty); the heavy rain map only when there's a rain area (cpc_rain_always forces it).",
+  "cpc_periods": [
+    "8-14",
+    "3-7"
+  ],
+  "cpc_show_empty": true,
+  "cpc_rain_always": false,
+  "tide_sites_2": [],
+  "_tide_sites_2": "Sites for the second high tide graphic (high_tides_2.png). Same fields as tide_sites.",
+  "aqi_area": "Charlotte",
+  "aqi_state": "NC",
+  "_aqi_area": "AirNow reporting area for the air quality graphic (official current AQI + state forecast; no key). If it isn't found, the nearest reporting area is used. Days without an official forecast use CAMS model guidance (Open-Meteo), marked with *.",
+  "warm_departure_min": 5,
+  "_warm_departure_min": "Above-average graphic: days whose forecast high is at least this many degrees above the 1991-2020 average high. One day = single-day spotlight; several = warm stretch. No warm days = no graphic.",
+  "holiday_count": 6,
+  "holidays_off": [],
+  "holidays_extra": [],
+  "_holidays": "Holiday countdown: holiday_count = how many to show (1 spotlight + the rest listed). holidays_off = names to skip, e.g. [\"Valentine's Day\"]. holidays_extra = your own, e.g. {\"name\": \"Hanukkah\", \"date\": \"2026-12-04\", \"icon\": \"1f54e\"} or a yearly {\"name\": \"Harborfest\", \"date\": \"06-12\", \"icon\": \"1f389\"}. Icons: any code in wxgfx/data/holiday_icons.",
+  "_drought": "Drought Monitor (full-screen map of NC & SC from the weekly U.S. Drought Monitor) with the worst drought category in NC and SC and Charlotte's rainfall vs normal for the last 30/60/90 days and since Jan 1 (ACIS, CLTthr).",
+  "fullscreen_maps": true,
+  "_fullscreen_maps": "Also make a full-screen version (map fills the image, info bars along the bottom) of every map graphic, saved as <name>_full.png. fullscreen_local_view = [w, e, s, n] zoom for the local maps.",
+  "ffg_hours": [
+    1,
+    3,
+    6
+  ],
+  "_ffg": "Flash Flood Guidance maps (ffg_1hr, ffg_3hr, ffg_6hr + _full versions): rain needed in that many hours to start flooding small streams, from the NWS River Forecast Centers' hourly gridded FFG. ffg_hours can include 1, 3, 6, 12, 24.",
+  "_reports": "Observed reports: rain_reports = CoCoRaHS 24-hour totals (made when someone reports rain_reports_min or more); storm_snow/rain/wind_reports = NWS Local Storm Reports + Public Information Statements from the last storm_reports_hours (made only when there are reports).",
+  "rain_reports_min": 0.1,
+  "cocorahs_states": [
+    "NC",
+    "SC"
+  ],
+  "storm_reports_hours": 24,
+  "_tropical_pack": "Hurricane-threat graphics, saved to output/.../Tropical/ (+ vertical/post/square inside it). Only made while a storm threatens: cone over the Carolinas, 34-kt wind chance >= tropical_min_prob, NWS Wakefield hurricane statements, or the track within tropical_threat_miles. tropical_always: true makes them for any active Atlantic storm. Evacuations / outages / checklist can be typed into overrides.json under \"tropical\".",
+  "tropical_min_prob": 5,
+  "tropical_threat_miles": 400,
+  "tropical_always": false,
+  "_bigtext": "Big-text social twins (<name>_big.png) of every map: giant headline, value callouts on the map, caption box, tagline banner, logo. Text options: overrides.json -> bigtext (see README).",
+  "bigtext_maps": true,
+  "bigtext_formats": [
+    "post"
+  ],
+  "_social": "Social sizes (square / vertical / post): social_minimal drops tiny text and enlarges the rest; social_bigtext_main makes the Big Text layout the main file for every map graphic; social_min_text / social_scale / social_para_min tune it.",
+  "social_minimal": true,
+  "social_bigtext_main": true,
+  "bigtext_legend": "strip",
+  "map_color_mode": "smooth",
+  "rain_palette": "classic",
+  "bigtext_callouts": 4,
+  "_fronts": "WPC forecast fronts (mapservices.weather.noaa.gov natl_fcst_wx_chart, no key): fronts_outlook (Today / Tomorrow / Day 3) plus a full map per day with cold/warm/stationary/occluded fronts and H/L centers. WPC only publishes Days 1-3 as vectors. fronts_days picks days; fronts_always makes it even with no fronts.",
+  "fronts_days": [
+    1,
+    2,
+    3
+  ],
+  "_frost_risk": "Frost & freeze risk: table of forecast lows + risk by location for the next frost_nights nights, plus a risk map per night with frost. NDFD lows adjusted for wind/cloud. Only made when frost is possible (frost_always forces it).",
+  "_temp_drop": "Temperature crash: biggest drop from a warm high to the coldest low that follows (within tempdrop_span days), Mid-Atlantic + Charlotte Metro maps with city callouts. Made when a city drops tempdrop_min F (Charlotte Metro: tempdrop_min_local); tempdrop_always forces it.",
+  "_temp_drop_highs": "temp_drop_highs: the biggest ONE-DAY fall in the daily high (front arrives), Mid-Atlantic + Charlotte Metro. Made when a city falls tempdrop_highs_min F (Charlotte Metro: tempdrop_highs_min_local).",
+  "tempdrop_highs_min": 12,
+  "tempdrop_highs_min_local": 10,
+  "tempdrop_min": 20,
+  "tempdrop_min_local": 15,
+  "tempdrop_span": 4,
+  "tempdrop_callouts": 9,
+  "tempdrop_local_callouts": 8,
+  "tempdrop_always": false,
+  "_frost_region": "frost_region / freeze_potential: frost-risk and freeze-low maps for the Mid-Atlantic and Charlotte Metro, per night (NDFD lows; risk categories, not percent chances). Made when the view reaches frost_min_level / freeze_min_temp (F).",
+  "freeze_min_temp": 32,
+  "frost_nights": 3,
+  "frost_min_level": 1,
+  "frost_always": false,
+  "_output_layout": "\"category\" = output/latest_rickywx/<NN Category>/ (wide graphics) + Vertical/ Post/ Square/ inside  (01 Forecast, 02 Severe & Alerts, 03 Temperature, 04 Rain & Flooding, 05 Snow & Ice, 06 Wind, 07 Tides & Coast, 08 Tropical, 09 Long Range, 10 Climate & Drought, 11 Air Quality & Sun, 12 Aviation). \"flat\" = the old layout (wide at the top, vertical/ post/ square/ Tropical/).",
+  "output_layout": "category",
+  "_latest_folder": "Name of the always-current folder inside output/ (OBS, phone page and Drive use it). An old output/latest is moved here automatically.",
+  "latest_folder": "latest_cwg",
+  "_tide_hours_fallback": "The tide chart runs exactly through the end of the official NWS forecast, nothing beyond it. Only if the NWS forecast is unavailable does it show this many hours of predicted tide instead.",
+  "tide_hours_fallback": 48,
+  "_nadocast": "Nadocast AI tornado probabilities (data.nadocast.com, no key; needs eccodes + numpy). Day-1 forecast from the latest run, blended across the published model versions (2022 + 2024 preliminary) when more than one exists. Maps for VA/NC and the eastern U.S., each made only when its peak reaches nadocast_min (%). nadocast_calibration: spc or abs.",
+  "nadocast_min": 2,
+  "nadocast_calibration": "spc",
+  "nadocast_always": false,
+  "_keep_hours": "Dated run folders in output/ older than this many hours are deleted after every run and by the scheduled cleanup (cleanup_output.bat). 0 = keep everything. latest_rickywx is never touched.",
+  "keep_hours": 48,
+  "zooms": [
+    "charlotte_metro",
+    "greensboro",
+    "raleigh",
+    "wilmington",
+    "asheville",
+    "obx",
+    "nc_mountains",
+    "greenville_nc",
+    "hatteras",
+    "columbia_sc",
+    "greenville_spartanburg",
+    "florence_sc"
+  ],
+  "_zooms": "Local zoom areas. Each gets zoom maps (zoom_products) and a regional 7-day. Remove an area to stop making its graphics.",
+  "zoom_products": [
+    "highs",
+    "lows",
+    "pop",
+    "gust",
+    "qpf",
+    "spc",
+    "snow"
+  ],
+  "zoom_days": 1,
+  "_ndfd_sectors": "NDFD sectors tried in order; the first that covers both Carolinas is used (seast = Southeast, conus = whole country, bigger download).",
+  "airport_name": "Charlotte Douglas International Airport",
+  "srf_places": {
+    "Wrightsville Beach": [
+      "New Hanover",
+      "Wrightsville"
+    ],
+    "Myrtle Beach": [
+      "Horry",
+      "Myrtle"
+    ],
+    "Outer Banks": [
+      "Dare",
+      "Outer Banks"
+    ]
+  },
+  "_tropical_zone": "Optional NWS zone (e.g. NCZ071) for the hurricane threat graphics; left out = looked up from the location.",
+  "normals_fit": [
+    70.7,
+    19.4,
+    51.4,
+    19.3
+  ],
+  "_normals_fit": "Cosine fit of the home station's 1991-2020 normals: mean high, high swing, mean low, low swing (deg F). Approximate Charlotte values.",
+  "state_label_scale": 1.45,
+  "_state_label_scale": "Size of the city names and numbers on the NC/SC statewide maps (1.0 = original size). Bigger = fewer small towns fit.",
+  "rip_places": [
+    {
+      "name": "Corolla / Duck",
+      "office": "AKQ",
+      "keys": [
+        "Currituck"
+      ],
+      "fips": [
+        "37053"
+      ],
+      "ll": [
+        -75.83,
+        36.3
+      ]
+    },
+    {
+      "name": "Outer Banks",
+      "office": "MHX",
+      "keys": [
+        "Northern Outer Banks",
+        "Dare",
+        "Outer Banks"
+      ],
+      "fips": [
+        "37055"
+      ],
+      "ll": [
+        -75.62,
+        35.8
+      ]
+    },
+    {
+      "name": "Hatteras Island",
+      "office": "MHX",
+      "keys": [
+        "Hatteras",
+        "Hyde"
+      ],
+      "fips": [
+        "37095"
+      ],
+      "ll": [
+        -75.62,
+        35.3
+      ]
+    },
+    {
+      "name": "Crystal Coast",
+      "office": "MHX",
+      "keys": [
+        "Carteret",
+        "Crystal Coast"
+      ],
+      "fips": [
+        "37031"
+      ],
+      "ll": [
+        -76.7,
+        34.68
+      ]
+    },
+    {
+      "name": "Topsail",
+      "office": "MHX",
+      "keys": [
+        "Onslow",
+        "Topsail"
+      ],
+      "fips": [
+        "37133",
+        "37141"
+      ],
+      "ll": [
+        -77.4,
+        34.45
+      ]
+    },
+    {
+      "name": "Wrightsville / Carolina Beach",
+      "office": "ILM",
+      "keys": [
+        "New Hanover",
+        "Wrightsville"
+      ],
+      "fips": [
+        "37129"
+      ],
+      "ll": [
+        -77.85,
+        34.05
+      ]
+    },
+    {
+      "name": "Brunswick Beaches",
+      "office": "ILM",
+      "keys": [
+        "Brunswick"
+      ],
+      "fips": [
+        "37019"
+      ],
+      "ll": [
+        -78.2,
+        33.85
+      ]
+    },
+    {
+      "name": "Myrtle Beach",
+      "office": "ILM",
+      "keys": [
+        "Horry",
+        "Myrtle"
+      ],
+      "fips": [
+        "45051"
+      ],
+      "ll": [
+        -78.8,
+        33.7
+      ]
+    },
+    {
+      "name": "Charleston",
+      "office": "CHS",
+      "keys": [
+        "Charleston",
+        "Berkeley"
+      ],
+      "fips": [
+        "45019"
+      ],
+      "ll": [
+        -79.8,
+        32.75
+      ]
+    },
+    {
+      "name": "Hilton Head",
+      "office": "CHS",
+      "keys": [
+        "Beaufort",
+        "Jasper",
+        "Hilton Head"
+      ],
+      "fips": [
+        "45013",
+        "45053"
+      ],
+      "ll": [
+        -80.75,
+        32.15
+      ]
+    }
+  ],
+  "zoom_snow_areas": [
+    "nc_mountains"
+  ],
+  "_zoom_snow_areas": "Areas that also get a zoomed snowfall map (made only when snow is in the forecast; set snow_map_always true to always make it)."
+}

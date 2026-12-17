@@ -1,0 +1,45 @@
+name: CWG Graphics
+
+on:
+  schedule:
+    - cron: "0 10,16,21 * * *"   # 5 AM, 11 AM, 4 PM Eastern (standard time); an hour later in summer
+    - cron: "0 2 * * *"          # 9 PM Eastern
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Render graphics (live data)
+        run: python run.py
+      - name: Build gallery page
+        run: python tools/build_site.py output/latest_cwg _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: render
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
