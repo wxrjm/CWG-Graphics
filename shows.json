@@ -4,23 +4,48 @@
       "default_seconds": 10,
       "transition": "fade",
       "slides": [
-        {"path": "Charlotte Metro/7-Day Charlotte Metro.png"},
-        {"path": "Charlotte Metro/Charlotte Metro Highs Day 1.png"},
-        {"path": "Temperature/State Highs Day 1 Map.png"},
-        {"path": "Charlotte Metro/Charlotte Metro Rain Chance Day 1.png"},
-        {"path": "Rain & Flooding/3 Day Rainfall Potential State.png"},
-        {"path": "SPC Outlooks/State SPC Day 1.png"},
-        {"path": "Greensboro/7-Day Greensboro.png"},
-        {"path": "Raleigh/7-Day Raleigh.png"},
-        {"path": "Wilmington/7-Day Wilmington.png"},
-        {"path": "Asheville/7-Day Asheville.png"},
-        {"path": "Outer Banks/7-Day Outer Banks.png"},
-        {"path": "NC Mountains/7-Day NC Mountains.png"},
-        {"path": "Greenville NC/7-Day Greenville NC.png"},
-        {"path": "Hatteras/7-Day Hatteras.png"},
-        {"path": "Columbia SC/7-Day Columbia SC.png"},
-        {"path": "Greenville-Spartanburg/7-Day Greenville-Spartanburg.png"},
-        {"path": "Florence SC/7-Day Florence SC.png"}
+        {
+          "path": "Charlotte Metro/7-Day Charlotte Metro.png"
+        },
+        {
+          "path": "Charlotte Metro/Charlotte Metro Highs Day 1.png"
+        },
+        {
+          "path": "Charlotte Metro/Charlotte Metro Rain Chance Day 1.png"
+        },
+        {
+          "path": "Greensboro/7-Day Greensboro.png"
+        },
+        {
+          "path": "Raleigh/7-Day Raleigh.png"
+        },
+        {
+          "path": "Wilmington/7-Day Wilmington.png"
+        },
+        {
+          "path": "Asheville/7-Day Asheville.png"
+        },
+        {
+          "path": "Outer Banks/7-Day Outer Banks.png"
+        },
+        {
+          "path": "NC Mountains/7-Day NC Mountains.png"
+        },
+        {
+          "path": "Greenville NC/7-Day Greenville NC.png"
+        },
+        {
+          "path": "Hatteras/7-Day Hatteras.png"
+        },
+        {
+          "path": "Columbia SC/7-Day Columbia SC.png"
+        },
+        {
+          "path": "Greenville-Spartanburg/7-Day Greenville-Spartanburg.png"
+        },
+        {
+          "path": "Florence SC/7-Day Florence SC.png"
+        }
       ]
     }
   }
