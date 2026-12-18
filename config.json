@@ -23,10 +23,15 @@
     "aviation_raleigh",
     "aviation_charleston",
     "zooms",
-    "regional_7day"
+    "regional_7day",
+    "spc_hazards",
+    "spc_3panel",
+    "outlooks",
+    "state_outlooks",
+    "winter_maps"
   ],
   "_graphics_off": "Only region and city graphics are made: the zoom areas (Charlotte Metro, Greensboro, Raleigh, etc.), their 7-days, the NC and SC state temperature maps, coastal tide / beach / rip current graphics, and Raleigh + Charleston aviation. Everything statewide and every graphic centered on Charlotte/CLT outside the Charlotte Metro zoom is listed in graphics_off; move a name back into graphics to turn it on.",
-  "graphics_off": ["daily","what_to_know","hourly","spc_hazards","spc_3panel","model_maps","rrfs_maps","today_vs_tomorrow","gust_peaks","current","alert_maps","outlooks","ffg","ndfd_maps","winter_maps","reports","drought","first_freeze","frost_risk","temp_drop","temp_drop_highs","state_outlooks","state_windchill","asos_temps","obs_rain","city_table","rain_timing","state_fields","hr_temps","aurora","outage_risk","holiday_forecast","snow_probability","frost_region","freeze_potential","commute","weekend","tropics","warning_count","holiday_countdown","tropical_pack","7day","feels_like","wind_chill","dewpoints","rain_totals","wind","gust_bars_48","gust_bars_48_dir","gust_table_48","precip_timeline","week_extremes","what_to_expect","safety_graphics","alerts","yesterday","month_rain","record_watch","above_average","below_average","temp_vs_normal","sunset_quality","degree_days","sun_uv","air_quality","aviation"],
+  "graphics_off": ["daily","what_to_know","hourly","model_maps","rrfs_maps","today_vs_tomorrow","gust_peaks","current","alert_maps","ffg","ndfd_maps","reports","drought","first_freeze","frost_risk","temp_drop","temp_drop_highs","state_windchill","asos_temps","obs_rain","city_table","rain_timing","state_fields","hr_temps","aurora","outage_risk","holiday_forecast","snow_probability","frost_region","freeze_potential","commute","weekend","tropics","warning_count","holiday_countdown","tropical_pack","7day","feels_like","wind_chill","dewpoints","rain_totals","wind","gust_bars_48","gust_bars_48_dir","gust_table_48","precip_timeline","week_extremes","what_to_expect","safety_graphics","alerts","yesterday","month_rain","record_watch","above_average","below_average","temp_vs_normal","sunset_quality","degree_days","sun_uv","air_quality","aviation"],
   "state_combined_temps": true,
   "_ndfd_maps": "Snowfall (next snow_hours) and 24-h max wind / gust maps from NDFD GRIB2. Needs: pip install eccodes numpy. Snow map is skipped when no snow is forecast.",
   "snow_hours": 72,
