@@ -612,7 +612,7 @@ def temp_graphics(pkg, cfg):
         return None
     out = []
     n = cfg.get("state_temp_days", 3)
-    for kind in ("highs", "lows"):
+    for kind in (("highs", "lows") if cfg.get("state_combined_temps", True) else ()):  # the old combined NC+SC maps
         for i, d in enumerate(sorted(td[kind])[:n], 1):
             out.append((f"state_{kind}_day{i}", _temp_graphic(td, kind, i, d, pkg, cfg)))
             if cfg.get("state_temp_clean", True):
